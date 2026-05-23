@@ -1,0 +1,23 @@
+# Maven
+target/
+*.class
+
+# Log files
+*.log
+
+# Local portable environment tools & data
+.tools/
+.mongodb_data/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
